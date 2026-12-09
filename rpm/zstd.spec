@@ -10,7 +10,7 @@
 %bcond_with tests
 
 Name:           zstd
-Version:        1.5.7
+Version:        1.6.0
 Release:        1
 Summary:        Zstd compression library
 
